@@ -13,6 +13,6 @@ $ bundle install
 **Start up**
 
 ```
-$ sh run-daemon.sh
+$ sh run.sh
 ```
 
