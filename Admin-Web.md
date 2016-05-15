@@ -5,7 +5,7 @@ Admin-Web is written in Sinatra and Ruby, and it's a small web application backe
 **Installation**
 
 ```
-$ gem install bundler
+$ gem install bundler --no-ri --no-rdoc
 $ cd admin-web
 $ bundle install
 ```
